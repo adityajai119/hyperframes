@@ -41,7 +41,7 @@ export function buildNav(docs) {
   });
   tab.groups = [{ group: "Catalog", pages: ["catalog/index", ...groups] }];
   fs.writeFileSync(path.join(docs, "docs.json"), JSON.stringify(config, null, 2) + "\n");
-  console.log(`Rebuilt Catalog nav: ${groups.length} groups, ${items.length} items.`);
+  console.log(`Rebuilt Catalog nav: ${groups.length} groups, ${data.items.length} items.`);
 }
 
 // realpath first so a symlinked invocation (and fileURLToPath for spaces)
